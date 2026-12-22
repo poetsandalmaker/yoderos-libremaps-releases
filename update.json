@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha97",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nThe update check reports the reason in plain words instead of the last Java exception, so a unit with no DNS says \"No internet\" instead of naming jsDelivr.\n"
+  "version": "1.0-alpha98",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nMaps can come from a PMTiles or MBTiles file on the unit instead of a tile server, with five themes (Bright, Dark, Liberty, Positron, Fiord) painting the same archive. A Colorado archive is in the maps release.\n"
 }
