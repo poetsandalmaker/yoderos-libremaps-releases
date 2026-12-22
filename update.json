@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha89",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\n**Ajustes > Mapa y clima > Mapa > «Estilo del mapa»**: your Camry style plus Liberty, Bright, Positron and Eclipse, to compare against yours. The four public ones need internet and do not follow day and night.\n\nEverything else is as before: the map is MapLibre, and the street name, crossing bubbles, route, tilt and the offline map are still missing.\n"
+  "version": "1.0-alpha90",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\n**Ajustes > Mapa y clima > Navegación > «Estilo del mapa»**: your Camry palette, plus Liberty, Bright, Positron and Eclipse to compare against it. The list moved to the Navigation section, where the rest of the navigation settings live, and uses the same interface as «Modo del mapa».\n"
 }
