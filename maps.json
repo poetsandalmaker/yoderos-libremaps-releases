@@ -1,0 +1,25 @@
+{
+ "maps": [
+  {
+   "file": "world.pmtiles",
+   "title": "World map",
+   "zooms": "0-5",
+   "bytes": 57813759,
+   "url": "https://github.com/poetsandalmaker/yoderos-libremaps-releases/releases/download/maps-v1/world.pmtiles"
+  },
+  {
+   "file": "north-america.pmtiles",
+   "title": "North America",
+   "zooms": "6-8",
+   "bytes": 159282345,
+   "url": "https://github.com/poetsandalmaker/yoderos-libremaps-releases/releases/download/maps-v1/north-america.pmtiles"
+  },
+  {
+   "file": "colorado.pmtiles",
+   "title": "Colorado",
+   "zooms": "9-14",
+   "bytes": 318018817,
+   "url": "https://github.com/poetsandalmaker/yoderos-libremaps-releases/releases/download/maps-v1/colorado.pmtiles"
+  }
+ ]
+}
