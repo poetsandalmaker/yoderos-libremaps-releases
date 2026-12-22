@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha91",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\n**Setup > Navigation** now has a body: **Estilo del mapa**, showing the current style, which opens the five-style list (YoderOS Camry, Liberty, Bright, Positron, Eclipse). The stray row in the StradaOS settings page is gone.\n"
+  "version": "1.0-alpha92",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\n**Setup > Navigation > Map theme**: Day, Night or Auto. Day draws Liberty, Night draws Eclipse, Auto follows the interface clock. Default is Auto.\n"
 }
