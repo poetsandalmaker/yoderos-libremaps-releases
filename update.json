@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha104",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nThe Offline map page lists every archive the same way: size, Installed or Download, tap to fetch or delete. The list comes from maps.json in the release repository, so another state is one line there, not a new build.\n"
+  "version": "1.0-alpha105",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nThe map draws at every zoom again. Each zoom band was capped at the top zoom of its archive, so past z14 nothing drew; the deepest band now runs to z24 and overzooms. The background layer no longer gets a source, which had been invalidating the style. The switch is the online map, off by default, used only while wifi is there.\n"
 }
