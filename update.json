@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha109",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nTwo fingers on the map set 2D or 3D. Dragged nearly flat it snaps to 2D and writes that answer, so the button and Setup agree; anywhere above that it is just this view's angle, and it holds until you change the mode on purpose. A pinch or a pan is not a tilt and changes nothing.\n\nIn 3D the marker is the ring and arrow you already have, standing up: the ring is squashed into the ground plane with a visible side, and the arrow rises out of it instead of lying flat."
+  "version": "1.0-alpha110",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nThe 3D marker is one emblem, the way the flat one is: the arrow is clipped by the ring, so its foot meets the rim and the two share a single outline. The whole disc lies on the map plane, foreshortened by the tilt (cos of the pitch), with its height showing as a red side underneath.\n\nTwo fingers on the map still set 2D or 3D: dragged nearly flat it snaps to 2D and writes that answer; anything above that is just this view's angle."
 }
