@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha98",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nMaps can come from a PMTiles or MBTiles file on the unit instead of a tile server, with five themes (Bright, Dark, Liberty, Positron, Fiord) painting the same archive. A Colorado archive is in the maps release.\n"
+  "version": "1.0-alpha99",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nThe Map file row is now really in the offline page: pick a PMTiles or MBTiles archive from the app folder or import one, and five themes paint it.\n"
 }
