@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha90",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\n**Ajustes > Mapa y clima > Navegación > «Estilo del mapa»**: your Camry palette, plus Liberty, Bright, Positron and Eclipse to compare against it. The list moved to the Navigation section, where the rest of the navigation settings live, and uses the same interface as «Modo del mapa».\n"
+  "version": "1.0-alpha91",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\n**Setup > Navigation** now has a body: **Estilo del mapa**, showing the current style, which opens the five-style list (YoderOS Camry, Liberty, Bright, Positron, Eclipse). The stray row in the StradaOS settings page is gone.\n"
 }
