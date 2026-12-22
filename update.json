@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha105",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nThe map draws at every zoom again. Each zoom band was capped at the top zoom of its archive, so past z14 nothing drew; the deepest band now runs to z24 and overzooms. The background layer no longer gets a source, which had been invalidating the style. The switch is the online map, off by default, used only while wifi is there.\n"
+  "version": "1.0-alpha106",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nThe map holds together zooming out. The theme draws each place name in Latin and in its own script, and the app carries only Latin glyphs, so a wider view asked for glyph ranges that did not exist. A failed range empties the whole frame. Every missing range is now an empty file: the label draws without those characters and the map survives.\n"
 }
