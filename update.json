@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha88",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\n**1.0-alpha88: the migration.** The launcher with MapLibre drawing the map instead of our own renderer:\nboth Camry styles, the car followed with heading, speed-based zoom, pads and car height, the panel blur read\nback from the render surface, the marker, the pin and the long press.\n\nMissing: the street name under the car, the crossing-street bubbles, the route, tilt, and the offline map\n(MapLibre cannot read our mapsforge `.map`; this build draws online vector tiles only).\n\n`map_engine` = 0 goes back to our renderer, 1 (the default) is MapLibre.\n"
+  "version": "1.0-alpha89",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\n**Ajustes > Mapa y clima > Mapa > «Estilo del mapa»**: your Camry style plus Liberty, Bright, Positron and Eclipse, to compare against yours. The four public ones need internet and do not follow day and night.\n\nEverything else is as before: the map is MapLibre, and the street name, crossing bubbles, route, tilt and the offline map are still missing.\n"
 }
