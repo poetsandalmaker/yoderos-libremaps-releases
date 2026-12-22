@@ -1,4 +1,4 @@
 {
-  "version": "2026.12.22.1608",
-  "notes": "Map mode is one button: the compass cycles north up, follow 2D and follow 3D. New 3D vehicle marker taken from the unit's own."
+  "version": "2026.12.22.1626",
+  "notes": "The map is one family: Liberty in 2D and 3D, one fixed 45 degree angle, two fingers as a 3D switch, and a compass that answers every tap."
 }
