@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha92",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\n**Setup > Navigation > Map theme**: Day, Night or Auto. Day draws Liberty, Night draws Eclipse, Auto follows the interface clock. Default is Auto.\n"
+  "version": "1.0-alpha93",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nBright by day, Dark by night, both from OpenFreeMap. New Setup > Navigation > Offline map: 10, 25 or 50 miles around the car. The map now opens on the last known position, and the Toyota ring marker is back.\n"
 }
