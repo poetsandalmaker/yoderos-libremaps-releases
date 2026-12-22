@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha96",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nOffline map now downloads a whole state at a time, full detail, from a list of the fifty states. Each entry shows its size and how many parts it takes.\n"
+  "version": "1.0-alpha97",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nThe update check reports the reason in plain words instead of the last Java exception, so a unit with no DNS says \"No internet\" instead of naming jsDelivr.\n"
 }
