@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha95",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nTouching the map takes it out of follow mode: the car stays where it is on the map and the view keeps the position and zoom you gave it. Back to the car centres it again.\n"
+  "version": "1.0-alpha96",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nOffline map now downloads a whole state at a time, full detail, from a list of the fifty states. Each entry shows its size and how many parts it takes.\n"
 }
