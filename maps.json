@@ -20,6 +20,13 @@
    "zooms": "9-14",
    "bytes": 318018817,
    "url": "https://github.com/poetsandalmaker/yoderos-libremaps-releases/releases/download/maps-v1/colorado.pmtiles"
+  },
+  {
+   "file": "colorado-dem.pmtiles",
+   "title": "Colorado terrain",
+   "zooms": "0-11",
+   "bytes": 185631653,
+   "url": "https://github.com/poetsandalmaker/yoderos-libremaps-releases/releases/download/maps-v1/colorado-dem.pmtiles"
   }
  ]
 }
