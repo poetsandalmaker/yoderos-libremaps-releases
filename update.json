@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha94",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nOffline downloads are full detail (z14) for every radius, cut into parts that fit OpenFreeMap's limits. Pinch zoom now holds instead of snapping back on the next GPS reading.\n"
+  "version": "1.0-alpha95",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nTouching the map takes it out of follow mode: the car stays where it is on the map and the view keeps the position and zoom you gave it. Back to the car centres it again.\n"
 }
