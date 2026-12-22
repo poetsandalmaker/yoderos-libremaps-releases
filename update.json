@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha112",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nThe home widgets are objects now, so two of the same can exist. None of the six is ported yet: Navi, Audio, Phone, Weather, Clock and Dash show their title and nothing else, so the home is emptier than alpha111 by design. Layouts, the map, the rail, the divider, the Add tile and the editor are unchanged."
+  "version": "1.0-alpha113",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nThe Navi widget is Map now, and it draws no card: its area is the map, and a tap opens it full screen. The widget cards are solid again, with an opaque base under the glass."
 }
