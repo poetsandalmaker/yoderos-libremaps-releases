@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha103",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nLayered maps: the launcher draws every archive in its folder, each over the zooms the shallower one leaves free (world z0-5, North America z6-8, a state z9-14). The Offline map page downloads the world and continent files and counts the megabytes as they arrive.\n"
+  "version": "1.0-alpha104",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nThe Offline map page lists every archive the same way: size, Installed or Download, tap to fetch or delete. The list comes from maps.json in the release repository, so another state is one line there, not a new build.\n"
 }
