@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha99",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nThe Map file row is now really in the offline page: pick a PMTiles or MBTiles archive from the app folder or import one, and five themes paint it.\n"
+  "version": "1.0-alpha100",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nIcons come back (the 2x sprite index was missing), the six-theme list is finally in the build, and choosing a map file switches the running map instead of closing the page.\n"
 }
