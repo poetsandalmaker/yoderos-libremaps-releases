@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha101",
-  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nThe Navigation row names the selected map file (Colorado) instead of reporting None, and the map diagnostic line names it too.\n"
+  "version": "1.0-alpha102",
+  "notes": "_This build was prepared by an AI agent (OpenHands) on behalf of the owner._\n\nBright Night: a sixth map theme with Bright's hues on a dark ground. The theme list is two across so all seven fit the page.\n"
 }
