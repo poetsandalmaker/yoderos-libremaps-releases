@@ -1,4 +1,4 @@
 {
-  "version": "2026.12.23.0711",
-  "notes": "Changing a widget and going back no longer leaves the home blank grey."
+  "version": "2026.12.23.0735",
+  "notes": "The Projection tile now opens Open Headunit, and only appears when a phone is plugged in."
 }
