@@ -1,4 +1,4 @@
 {
-  "version": "2026.12.23.0454",
-  "notes": "Two fingers tilt, pan and twist in 3D and nowhere else; the angle you leave is kept. Panning is no longer undone. The 3D icon turns on the ground plane now instead of rolling on its edge."
+  "version": "2026.12.23.0523",
+  "notes": "The map survives a rebuild: the full screen map is the same map, with no flash and no reload. The whole width of the map column is tappable, compass and zoom alike."
 }
