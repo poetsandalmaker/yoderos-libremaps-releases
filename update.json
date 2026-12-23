@@ -1,4 +1,4 @@
 {
-  "version": "2026.12.23.0611",
-  "notes": "The map behind the panels is blurred now, about six times a second. The map survives a rebuild, and the whole width of the map column is tappable."
+  "version": "2026.12.23.0652",
+  "notes": "The audio card is rebuilt: it reads Android media sessions, shows title, artist and times, and its three transport buttons work. Android Auto over Open Headunit is not covered yet."
 }
