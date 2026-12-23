@@ -1,4 +1,4 @@
 {
-  "version": "2026.12.23.0425",
-  "notes": "A rotation made by hand sticks until the compass is tapped. The car icon is drawn relative to the map now, so it still points the way the car is going."
+  "version": "2026.12.23.0454",
+  "notes": "Two fingers tilt, pan and twist in 3D and nowhere else; the angle you leave is kept. Panning is no longer undone. The 3D icon turns on the ground plane now instead of rolling on its edge."
 }
