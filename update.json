@@ -1,4 +1,4 @@
 {
-  "version": "2026.12.23.0523",
-  "notes": "The map survives a rebuild: the full screen map is the same map, with no flash and no reload. The whole width of the map column is tappable, compass and zoom alike."
+  "version": "2026.12.23.0611",
+  "notes": "The map behind the panels is blurred now, about six times a second. The map survives a rebuild, and the whole width of the map column is tappable."
 }
