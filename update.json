@@ -1,4 +1,4 @@
 {
-  "version": "2026.12.23.0652",
-  "notes": "The audio card is rebuilt: it reads Android media sessions, shows title, artist and times, and its three transport buttons work. Android Auto over Open Headunit is not covered yet."
+  "version": "2026.12.23.0711",
+  "notes": "Changing a widget and going back no longer leaves the home blank grey."
 }
