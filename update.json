@@ -1,4 +1,4 @@
 {
-  "version": "2026.12.22.1626",
-  "notes": "The map is one family: Liberty in 2D and 3D, one fixed 45 degree angle, two fingers as a 3D switch, and a compass that answers every tap."
+  "version": "2026.12.23.0425",
+  "notes": "A rotation made by hand sticks until the compass is tapped. The car icon is drawn relative to the map now, so it still points the way the car is going."
 }
