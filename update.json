@@ -1,4 +1,4 @@
 {
-  "version": "2026.12.24.2230",
-  "notes": "The update check stops interrupting, and stops pointing at Strada"
+  "version": "2026.12.24.2310",
+  "notes": "The update window is gone; the row opens the update screen"
 }
