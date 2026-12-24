@@ -1,4 +1,4 @@
 {
-  "version": "2026.12.24.2310",
-  "notes": "The update window is gone; the row opens the update screen"
+  "version": "2026.12.24.2345",
+  "notes": "Setup gets an About page, and the Setup tile stops asking which theme it is"
 }
