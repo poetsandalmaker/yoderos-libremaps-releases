@@ -1,4 +1,4 @@
 {
-  "version": "2026.12.23.1225",
-  "notes": "Compass tap returns the view; the zoom stays where you put it."
+  "version": "2026.12.24.0648",
+  "notes": "The zoom row is translated again in every language."
 }
